@@ -14,6 +14,8 @@ Stack: Node.js + Express (backend, REST + JWT), MySQL 8 (skema di `database/sche
 5. Cek koneksi database: `npm run cek-db` (menampilkan versi MySQL dan memastikan semua tabel tersedia).
 6. Jalankan: `npm start`, lalu buka http://localhost:3000. Server berhenti dengan pesan jelas bila database tidak dapat dihubungi.
 7. (Opsional) Data contoh untuk melihat seluruh alur: `npm run seed-demo -- wazznxz126@gmail.com Fawwaz123.@! "Pak Fawwaz"` (jalankan setelah server aktif).
+8. Untuk AKUN pengguna pencari dan Penguhi bisa di buat secara mandiri untuk demo.
+9. langkah- langkahnya ( daftar akun-> login)
 
 ## Alur
 
