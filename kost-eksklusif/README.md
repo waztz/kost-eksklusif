@@ -9,11 +9,11 @@ Stack: Node.js + Express (backend, REST + JWT), MySQL 8 (skema di `database/sche
 1. Pastikan MySQL 8.0 (skema memakai collation `utf8mb4_0900_ai_ci`, tidak tersedia di MariaDB). Buat database: jalankan `database/schema.sql` di MySQL Workbench (atau `mysql -u root -p < database/schema.sql`).
 2. Salin `.env.example` menjadi `.env`, lalu isi `DB_PASSWORD` dan `JWT_SECRET`.
 3. Pasang dependensi: `npm install`
-4. Buat akun pemilik: `npm run seed -- pemilik@email.com passwordKuat123 "Pak Adi"`
+4. Buat akun pemilik: `npm run seed -- wazznxz126@gmail.com Fawwaz123.@! "Pak Fawwaz"`
    (ini juga membuat profil kost dasar, daftar fasilitas, dan 12 kamar contoh (blok A–D) jika tabel kamar masih kosong. Ubah atau hapus kamar contoh melalui menu Kamar & tarif.)
 5. Cek koneksi database: `npm run cek-db` (menampilkan versi MySQL dan memastikan semua tabel tersedia).
 6. Jalankan: `npm start`, lalu buka http://localhost:3000. Server berhenti dengan pesan jelas bila database tidak dapat dihubungi.
-7. (Opsional) Data contoh untuk melihat seluruh alur: `npm run seed-demo -- pemilik@email.com passwordKuat123 "Pak Adi"` (jalankan setelah server aktif).
+7. (Opsional) Data contoh untuk melihat seluruh alur: `npm run seed-demo -- wazznxz126@gmail.com Fawwaz123.@! "Pak Fawwaz"` (jalankan setelah server aktif).
 
 ## Alur
 
